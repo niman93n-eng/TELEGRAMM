@@ -1,0 +1,6 @@
+{
+  "name": "پیک | پیام‌رسان لحظه‌ای",
+  "description": "پیام‌رسان مدرن فارسی متصل به بک‌اند اختصاصی با پشتیبانی از گفتگوی مستقیم، گروهی و ارسال تصویر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
